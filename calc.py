@@ -64,6 +64,7 @@ def get_number_input(prompt: str, allow_exit: bool = False) -> Optional[Number]:
 
 def main() -> None:
     calc = ContinuousCalculator()
+    print("Welcome to the Continuous Physical Calculator!")
     print("=== Continuous Physical Calculator ===")
     print("Operators:\n",
           "+ : Addition \n"
