@@ -8,7 +8,7 @@
 **A stateful, extensible command-line calculator built with Python's standard library.**
 
 **Directly executable from terminal**
-
+Feel free to download and learn..
 
 [Features](#features) · [Architecture](#architecture) · [Tech Stack](#tech-stack) · [Getting Started](#getting-started) · [Usage](#usage)
 
